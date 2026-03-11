@@ -1,0 +1,16 @@
+{
+  "contract_address": "YOUR_MAIN_CONTRACT_ADDRESS_HERE",
+  "contracts": {
+    "player_manager": "YOUR_PLAYER_MANAGER_ADDRESS_HERE",
+    "game_settlement": "YOUR_GAME_SETTLEMENT_ADDRESS_HERE"
+  },
+  "vrf_config": {
+    "coordinator": "0x8103B0A8A00be2DDC778e6e7eaa21791Cd364625",
+    "key_hash": "0x474e34a077df58807dbe9c96d3c009b23b3c6d0cce433e59bbf5b34f823bc56c",
+    "subscription_id": 0
+  },
+  "game_settings": {
+    "max_players": 3,
+    "timeout_seconds": 300
+  }
+}

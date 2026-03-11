@@ -1,0 +1,18 @@
+# 依赖目录
+node_modules/
+
+# 编译输出
+artifacts/
+cache/
+typechain-types/
+
+# 环境文件
+.env
+.env.local
+
+# IDE 配置（可选，但 .idea/ 通常保留，如果你不想共享 IDE 配置可以忽略）
+.idea/
+.vscode/
+
+# 日志
+*.log
